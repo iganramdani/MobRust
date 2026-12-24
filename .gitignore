@@ -1,16 +1,10 @@
 # Rust build artifacts
 /target/
 **/target/
-Cargo.lock
+**/*.rs.bk
 
-# Local save-state snapshots and raw logs
+# Local snapshots, logs, and temporary files
 *.bin
 *.tmp
 *.log
-*.bundle
-
-# OS and editor noise
 .DS_Store
-Thumbs.db
-.vscode/
-.idea/

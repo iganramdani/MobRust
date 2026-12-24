@@ -1,0 +1,20 @@
+[package]
+name = "moba_core"
+version = "0.2.0"
+edition = "2021"
+description = "Deterministic headless MOBA simulation core for Android 2.5D and MLOps"
+
+[lib]
+name = "moba_core"
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+# Zero external dependencies for Milestone 0 vertical slice.
+# Add hecs / rerecast / polyanya only when Milestone 1 ECS & navmesh start.
+
+[profile.release]
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = "none"
